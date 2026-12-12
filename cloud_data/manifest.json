@@ -1,8 +1,8 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-10T19:09:13.921Z",
+  "generatedAt": "2026-12-12T13:24:44.789Z",
   "totalRequiredBytes": 92158919,
-  "totalOnDemandBytes": 228742692,
+  "totalOnDemandBytes": 231894708,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
@@ -23739,8 +23739,8 @@
     {
       "key": "assets/audio/shloka_vaani/manifest.json",
       "cloudPath": "audio/shloka_vaani/manifest.json",
-      "bytes": 393469,
-      "sha256": "4396e257737b51d83d02d406774f9bc4e34aa47b4767b6c644a9cfddfae9903b"
+      "bytes": 398100,
+      "sha256": "2586f4a425827f6998f41a5db7faeabf54be874908b669f1c6cb07db58339297"
     },
     {
       "key": "assets/audio/shloka_vaani/nirvana_shatkam/nirvana_shatkam_01_001.ogg",
@@ -25067,6 +25067,354 @@
       "cloudPath": "audio/shloka_vaani/prashna/prashna_01_016.ogg",
       "bytes": 23258,
       "sha256": "4cb3db6773d165d963fe20802c304c75886ea1e647b11e27372332ec9e68c763"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_001.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_001.ogg",
+      "bytes": 51765,
+      "sha256": "ab3be096ef46e6ee9321c70d9f9b0c437d09839a705a1b6ba1c7cd26045cfed5"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_002.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_002.ogg",
+      "bytes": 57200,
+      "sha256": "4d36cba48dcd4dfae8cc9114abb80dc2b9ed6178fa06f94a4702686ceff9cd20"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_003.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_003.ogg",
+      "bytes": 56516,
+      "sha256": "b0f733df64c98c44553369df7dfe04865cfecf1b82749bb81c005c6be73ef2ad"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_004.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_004.ogg",
+      "bytes": 99725,
+      "sha256": "744bf6f95f08cbb23f52c07a95fc71722e7a2f29b88788c582a5731b9c6c3380"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_005.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_005.ogg",
+      "bytes": 42004,
+      "sha256": "34a8c5d08c4d55bd95aa031aed057b3e8e912eaa777c71adce582ff4908b3cbd"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_006.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_006.ogg",
+      "bytes": 33322,
+      "sha256": "a069fe8fb1eca5f5f789745135a635ddd06adcf80d9ad05ec733d50fc029c894"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_007.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_007.ogg",
+      "bytes": 38444,
+      "sha256": "ded3e70c9a240aed11ee5478ba39a82200b59944e00d7758f469e6582da66c55"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_008.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_008.ogg",
+      "bytes": 33794,
+      "sha256": "f8a7ca9500da36e0a51997ea9a81c1a9832eccc23e63d8aed1b07cd40299327a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_009.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_009.ogg",
+      "bytes": 37013,
+      "sha256": "7c3056cb9e4a460f69ced5ae9b17b6ab481f253bfde6cc60f6d7b6730ada2afd"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_010.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_010.ogg",
+      "bytes": 38929,
+      "sha256": "01b130ac0960db9fc061ce4d63f7f397190b5541718e7af8ea00a74b24be05e0"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_011.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_011.ogg",
+      "bytes": 34389,
+      "sha256": "ccf63bd983ea2f442362b5edf5950324f57758fb0c7f8a0828a1ba88ff02ed5f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_012.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_012.ogg",
+      "bytes": 35562,
+      "sha256": "671e95554b8f1e880757032e0a7866f25c7300199a011bb0652b00f92e39e7ea"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_02_013.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_02_013.ogg",
+      "bytes": 36438,
+      "sha256": "d8bb8c270f85ba805a88217a07f9adb647586279b7753859942af37aa553b369"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_001.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_001.ogg",
+      "bytes": 69901,
+      "sha256": "29cee6deea680063ae4f13c2294620d4c00369d54300745ce2d3d5584353e213"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_002.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_002.ogg",
+      "bytes": 24109,
+      "sha256": "eb573ee25aada6391364942fb3cdb9199a217acb94f80ffb66159b4141350043"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_003.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_003.ogg",
+      "bytes": 38289,
+      "sha256": "8544f12cc37f6b731e02dfff481cd9f6d4753b7a12f077e00d2449803dc621fa"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_004.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_004.ogg",
+      "bytes": 47192,
+      "sha256": "b55b8d82f332690dbb31a3746c4ea48f32f8b5e049524f2ca2f87212d3f7fb81"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_005.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_005.ogg",
+      "bytes": 57423,
+      "sha256": "25215bdb0397467c82c069f71de1ddfd1a5deaefc400ed5eb493736b4ae5e483"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_006.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_006.ogg",
+      "bytes": 49826,
+      "sha256": "81f3dff008582f77307526b1504f1a28d97865379b345b07e6b66a421a331748"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_007.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_007.ogg",
+      "bytes": 33927,
+      "sha256": "ba6feab4d1135c1e8d2b845b61cb6a1bec09f0afda272b269419ab3e8ad1bfbd"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_008.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_008.ogg",
+      "bytes": 64950,
+      "sha256": "3f365ecfdb547bf025c05219d566d38fe52107fff44c68b977fecad70fce9b7a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_009.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_009.ogg",
+      "bytes": 31214,
+      "sha256": "140947d5bc66d372ee3a1d105c44651af7e04c554ecb494877e9d18f615aad78"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_010.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_010.ogg",
+      "bytes": 35746,
+      "sha256": "b703f6f5b8a4efb7ba0cfbcc947b799dd60bb276e26b43aa7d0b4d42e4114b49"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_011.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_011.ogg",
+      "bytes": 27845,
+      "sha256": "d90d2b8597acbce38e38cc534e8cd311e451ece40e4cfa520ae5c6cff06c9f59"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_03_012.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_03_012.ogg",
+      "bytes": 44746,
+      "sha256": "c7a5a916310f5c1d9d8b6757ab1737f6637bfd4f6a775e9b971095cc47c12c8d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_001.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_001.ogg",
+      "bytes": 66549,
+      "sha256": "5429d0accfc7aabd1b49c63553bd8a155ff054feca25666b691a8b2e428d2063"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_002.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_002.ogg",
+      "bytes": 117445,
+      "sha256": "b6d3fd9ee5dfdd8fc62e5e4cc86777c661dbe5e9f27e35e9499c9f986bb5142e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_003.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_003.ogg",
+      "bytes": 53320,
+      "sha256": "9f848524318c7ed0c250cff223eafa028344bec8e0efdaaee4d37f23f0320241"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_004.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_004.ogg",
+      "bytes": 59288,
+      "sha256": "2abfe232ff6786cf7e5b173edf5f3c07c2829e5f23c1d5bf95ebb962a3c6ab17"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_005.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_005.ogg",
+      "bytes": 92722,
+      "sha256": "a98bdf6fc0575c3805f614f889e1b4b6d966d275ad6f33e28d6917723d778daf"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_006.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_006.ogg",
+      "bytes": 36568,
+      "sha256": "130714a7cd8863fd74a835d94a09e1144add72bc746f8951fc7e75e4f5b6077a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_007.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_007.ogg",
+      "bytes": 34220,
+      "sha256": "ab04ccf810e892027527dc41fe8636bf8642c18fe871be971c21b0add33eb278"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_008.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_008.ogg",
+      "bytes": 144830,
+      "sha256": "fa42c34ca2af384cbe432c97e03304627afb69f91837fd4f6e6b06c863b5d528"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_009.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_009.ogg",
+      "bytes": 42712,
+      "sha256": "bdfe0852eaa506bca7bd0e01c2abf53afe45b4df6e068008b0976355415e0ca7"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_010.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_010.ogg",
+      "bytes": 51623,
+      "sha256": "432e50087533a9e31a7266d854f3062fb037d9e23b890b6dc3521278085e9583"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_04_011.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_04_011.ogg",
+      "bytes": 48136,
+      "sha256": "c6ff6a6eba7e455a012d478bec887011b0d76f09840f25da2574e6b641bc847e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_05_001.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_05_001.ogg",
+      "bytes": 50906,
+      "sha256": "b7b5f9add950e52cae90eaf1b3354d3b1f94d5f14642645206c4182a189274cb"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_05_002.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_05_002.ogg",
+      "bytes": 44908,
+      "sha256": "8ea37cffac1163d84c02db723fb6b74112dacd8bade1b58eb7c5d08f29304db7"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_05_003.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_05_003.ogg",
+      "bytes": 67961,
+      "sha256": "627e1d067d3596b66e3a4cfbce75c94efaa18769d06a96011a577ea444557490"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_05_004.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_05_004.ogg",
+      "bytes": 49317,
+      "sha256": "bf42f332b508cd607904b2ad57ce63779f01a727262605eace0b284d3b0c5d50"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_05_005.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_05_005.ogg",
+      "bytes": 105186,
+      "sha256": "9611346df0bc373dca714f9a4aff1aa8450c3a2692f6d59877ec525eaa7a52f5"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_05_006.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_05_006.ogg",
+      "bytes": 46441,
+      "sha256": "e270abfb0c6a4751b404d6f22ee2dd44f4e411e0da80102aa431d6e77c3a1e37"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_05_007.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_05_007.ogg",
+      "bytes": 56351,
+      "sha256": "e933a88801e16460dd84309a9bd8e17c57a1b25b3fe309cc0aff41a12aa18939"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_06_001.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_06_001.ogg",
+      "bytes": 142063,
+      "sha256": "d924ea96795b886c46ea43c56af55fc9af3a03add7411f8c47d2150b6fa2fbbd"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_06_002.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_06_002.ogg",
+      "bytes": 33347,
+      "sha256": "455481005fa3a9135739371b1cef23227abcdc51b35bf9a125b1aa5af1e6e742"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_06_003.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_06_003.ogg",
+      "bytes": 37324,
+      "sha256": "cd222a9333e0e75e20a1021e694fc60cd3dafed4bc77a5e9f9be84b3918e01bd"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_06_004.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_06_004.ogg",
+      "bytes": 48169,
+      "sha256": "3b6ed13010a9ee71c5449e511cd5de156a783955ca3386654dcabdddfc566c20"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_06_005.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_06_005.ogg",
+      "bytes": 106144,
+      "sha256": "d0f03c0cdf394e969fdcf1528c741ba7d0f4e8751291a2bb5214528f4fe6315f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_06_006.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_06_006.ogg",
+      "bytes": 36138,
+      "sha256": "0ecd7fe2c3bf595e25503f6fa7901f6f11086b0c81b3ab3a1ebcf078e359bde2"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_06_007.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_06_007.ogg",
+      "bytes": 25272,
+      "sha256": "c4c7622c27f1ae5e977bbb6bb8140e062cb7a3aeb60b78169b3ff58d35409678"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/prashna/prashna_06_008.ogg",
+      "cloudPath": "audio/shloka_vaani/prashna/prashna_06_008.ogg",
+      "bytes": 43822,
+      "sha256": "c0170235092c9171b073408d951e6e10ebb2e09c5edb29e34ce1e7cb84b22c3a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_01_001.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_01_001.ogg",
+      "bytes": 70378,
+      "sha256": "3660b5e62ea121d58744c2e057938223c38750c50394009e8899c103b554070a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_01_002.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_01_002.ogg",
+      "bytes": 58305,
+      "sha256": "a2ff32c9dff03eb71cfe7548f76d435b77b781206389f05dab9648b8f3a23dda"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_01_003.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_01_003.ogg",
+      "bytes": 48687,
+      "sha256": "211d51da21c6869dd6c2f16f14f22974264871ca60d7556aa152ce5742e8c51d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_01_004.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_01_004.ogg",
+      "bytes": 23005,
+      "sha256": "3cb14b84278cb59ccbe7df5ba9834e813f61b47a55deef37083f11dd22fe8dba"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_01_005.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_01_005.ogg",
+      "bytes": 85848,
+      "sha256": "f851eda2e8c7b95ce85fce33d9c599aa2306e2e746529874735ac10fb249a469"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_01_006.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_01_006.ogg",
+      "bytes": 55255,
+      "sha256": "8e7a82c947369678e656d5f264ae2eaab66f4035057b1ede0d83e447f23850dc"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_01_007.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_01_007.ogg",
+      "bytes": 44876,
+      "sha256": "4f3eb6599798e0f0c3fbf6c211024e8f97b3f048749fe7f449f8d922ed076aa6"
     }
   ]
 }
