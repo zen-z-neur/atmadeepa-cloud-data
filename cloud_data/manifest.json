@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-12T13:24:44.789Z",
-  "totalRequiredBytes": 92158919,
+  "generatedAt": "2026-12-12T13:29:43.962Z",
+  "totalRequiredBytes": 92153908,
   "totalOnDemandBytes": 231894708,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 310440,
-      "sha256": "55a0729bd7d41996c034c3cf23d4544b8a508b581703edfc10270e483d439e7a"
+      "bytes": 310436,
+      "sha256": "618ec9a4f0242cf87c33a55044028dc07006d76eb5f8eea583071ef237803437"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -91,8 +91,8 @@
     {
       "key": "assets/content/scriptures/garuda_purana_saroddhara.json.gz",
       "cloudPath": "content/scriptures/garuda_purana_saroddhara.json.gz",
-      "bytes": 2012207,
-      "sha256": "9b55295efa32c5ede664f88b7078f5294fc763cb4b4a11fcd3da7076e4c4a045"
+      "bytes": 2009671,
+      "sha256": "ddc4fe2d1cc77bed265aac89f156fafe2d671f4ed836e4abeaedd769464cf36c"
     },
     {
       "key": "assets/content/scriptures/gita.json.gz",
@@ -187,14 +187,14 @@
     {
       "key": "assets/content/search_index.json.gz",
       "cloudPath": "content/search_index.json.gz",
-      "bytes": 1108711,
-      "sha256": "b9a315c3b782019d1311ff59aaa7464b79f617408d8f3bd9d39b7868f8698626"
+      "bytes": 1108752,
+      "sha256": "fc950d7b424504c71bcb3d3f82e64439b5f6415ff40847d0ebc990369093d5ab"
     },
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7457361,
-      "sha256": "cc3f07575522de41f1202f12d72fd8d624798969751f1996d953e0f8d8963f8d"
+      "bytes": 7454849,
+      "sha256": "50ae119184d7b2b1d70144590a38e5f016ebac8a3c1149aace6455950c51821e"
     },
     {
       "key": "assets/covers/aitareya.jpg",
