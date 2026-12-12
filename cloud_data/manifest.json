@@ -1,8 +1,8 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-12T13:29:43.962Z",
+  "generatedAt": "2026-12-12T14:31:59.246Z",
   "totalRequiredBytes": 92153908,
-  "totalOnDemandBytes": 231894708,
+  "totalOnDemandBytes": 231881306,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
@@ -14547,62 +14547,62 @@
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_001.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_001.ogg",
-      "bytes": 35899,
-      "sha256": "8f5c8f09a887e867993c75e447ed4d4fc7912665cb5509822227053ca8b67a6c"
+      "bytes": 37576,
+      "sha256": "6d56ae3852d9c5857fd83323f4ef4e3ae1b0aedd179fb97416ec164dd208ade7"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_002.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_002.ogg",
-      "bytes": 37001,
-      "sha256": "d619768baf149381f0514e4d58b5232710f557e8b2bc3f1b9350508b92b67b69"
+      "bytes": 32262,
+      "sha256": "b9a22c73cd5218b6ed834eb55b2e59c4e255e71cf428e8bd83a8787b1e617a32"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_003.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_003.ogg",
-      "bytes": 39068,
-      "sha256": "50c168c6810c5e0b7276b27fa3bc0c9beea3bcb0e410a5b58066f638b50d2239"
+      "bytes": 39474,
+      "sha256": "d12c566fb6a1664bed1888fc971b7f83fad5d31903fbc937da43768417ce1a24"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_004.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_004.ogg",
-      "bytes": 39071,
-      "sha256": "37808b7ad1b04f476c6b3abfbab0893c132561a971db2e0e41f24f974af8e99c"
+      "bytes": 36419,
+      "sha256": "233b8be4235976796f984e6485dc80d3589dd6777a239a98214b256bb59d4c19"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_005.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_005.ogg",
-      "bytes": 40065,
-      "sha256": "92bcfd74ed8316537b059674d9ea33dedeb77c5bdb9d8ad3485ab57696ddd990"
+      "bytes": 38787,
+      "sha256": "c66988e929526cf00a506e7f9fc7952fefc53010faea94933396a6102ea1dd63"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_006.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_006.ogg",
-      "bytes": 40201,
-      "sha256": "078060eb1d248c28aebb97699a91e74f8e80eac1880b3d1ebe3c399e0c0b43f7"
+      "bytes": 37897,
+      "sha256": "886099d37393c525bb7cd5cb14fd8d44a171e1a569e8633512790e3aab563057"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_007.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_007.ogg",
-      "bytes": 38220,
-      "sha256": "61765651cfc25d224473c39b28c508de55b68e936d34f99c7f518858483b1803"
+      "bytes": 37347,
+      "sha256": "8b5d5e0b324ed021741f74bbf1963ef9e8ad5b5ac61f86d96bf14f23726b8d3f"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_008.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_008.ogg",
-      "bytes": 41667,
-      "sha256": "a82e1b93811928bac83da29dc639fbd7ba41c8f72ac9cd97fcb44d59e54aa8ca"
+      "bytes": 39294,
+      "sha256": "31608f48560e9619195f790da27ff9447291aabbd77b593aa905af86c7831ae0"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_009.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_009.ogg",
-      "bytes": 39697,
-      "sha256": "4f158641103c82f8e1c6a5cdacefe29d109b12c4da196691b8859dea13649aaa"
+      "bytes": 38032,
+      "sha256": "9143ce9c1c63108a6cc4ab8e6e07ccd572c9e261259481b701992ded8450a2f4"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_010.ogg",
       "cloudPath": "audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_010.ogg",
-      "bytes": 38501,
-      "sha256": "a90600a4073dce883684ea6a3046a55d0e27134cc2f00c41f40ea9a2d69e64c5"
+      "bytes": 38900,
+      "sha256": "7a966820108a343297a72a5bd9ff0d0aeef2b8b07d4ace7c9e2e1d438bd84ea6"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_011.ogg",
