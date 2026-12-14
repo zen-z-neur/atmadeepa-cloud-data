@@ -1,8 +1,8 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-14T17:11:21.373Z",
-  "totalRequiredBytes": 64194378,
-  "totalOnDemandBytes": 272233056,
+  "generatedAt": "2026-12-14T17:23:13.118Z",
+  "totalRequiredBytes": 63224824,
+  "totalOnDemandBytes": 272805053,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
@@ -211,8 +211,8 @@
     {
       "key": "assets/covers/ashtavakra_gita.webp",
       "cloudPath": "covers/ashtavakra_gita.webp",
-      "bytes": 107660,
-      "sha256": "7a2b7288fcda17a73da85c1247d53905235d4aa94843431cb70df9c280d9d41d"
+      "bytes": 47318,
+      "sha256": "b60c8bcb22eb2c5d03ab6b3f505d0c2dc851584e7303cc6de1fb1d82a42ae6a9"
     },
     {
       "key": "assets/covers/atmabodha.webp",
@@ -243,12 +243,6 @@
       "cloudPath": "covers/brihadaranyaka.webp",
       "bytes": 106416,
       "sha256": "b0ee8d123c07b5c5c9dd30f3744daadbb80c1b074a0fc17e6312f959e73eb862"
-    },
-    {
-      "key": "assets/covers/category_gita.jpg",
-      "cloudPath": "covers/category_gita.jpg",
-      "bytes": 801552,
-      "sha256": "6708ed5283c6cf0959df316bb2cb1e9d82fe37c3ace716c7ef87b2f08e52bfab"
     },
     {
       "key": "assets/covers/category_gita.webp",
@@ -399,12 +393,6 @@
       "cloudPath": "covers/shvetashvatara.webp",
       "bytes": 94168,
       "sha256": "9ee996ccc02902c4ceb1d27053deca6acc946372b089fa10224b1636fd263fe9"
-    },
-    {
-      "key": "assets/covers/swasthani_brata_katha.webp",
-      "cloudPath": "covers/swasthani_brata_katha.webp",
-      "bytes": 107660,
-      "sha256": "7a2b7288fcda17a73da85c1247d53905235d4aa94843431cb70df9c280d9d41d"
     },
     {
       "key": "assets/covers/taittiriya.webp",
@@ -11147,6 +11135,90 @@
       "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_018.ogg",
       "bytes": 39887,
       "sha256": "7fd11e1e7b8601587ddc211f7ad72afa516616a473ce238b380bc5453b7f0558"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_019.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_019.ogg",
+      "bytes": 19692,
+      "sha256": "861fbc3d10e8ce2af3adc665c4af2fd101782ab09a4de8c510987a43a236dc3a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_020.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_020.ogg",
+      "bytes": 55059,
+      "sha256": "0248889aae141c24cb3419486b8d964b48dbacb4f721592f14e109cd5e2c909e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_021.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_021.ogg",
+      "bytes": 35622,
+      "sha256": "983c94a328d43b0b2ae14591b9d1cc09973f00247a63c8ae85e91326490f85ac"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_022.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_022.ogg",
+      "bytes": 41742,
+      "sha256": "e5a4a92c2850ab4a029ddd06e8ec1fb76161bf7987692113976e2800a339a85f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_023.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_023.ogg",
+      "bytes": 19692,
+      "sha256": "f051db1e734f2dff0f7ea6341c39cdff8c50f7841017648ce1feafcf09292fec"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_024.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_024.ogg",
+      "bytes": 55127,
+      "sha256": "c262332b4d7e39103fff29e5c8c86ec20bed9f7a465452889e1c7a72e4d93712"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_025.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_025.ogg",
+      "bytes": 50468,
+      "sha256": "eb09eeba95cce5856f29c40ac8ffc61e4c28ba6eea39abf771fc89e88c0da5c6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_026.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_026.ogg",
+      "bytes": 45783,
+      "sha256": "785fb59a61d547682c23b96f5d7f1e6b28b3d349f77ec3894a046622b3b3efa4"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_027.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_027.ogg",
+      "bytes": 19692,
+      "sha256": "4c10f72dff012a43cc03bc9b36b0fc84482402d732252c35594cf22e7f36da3e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_028.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_028.ogg",
+      "bytes": 56639,
+      "sha256": "716b06a6ffcd5cf3f38e1c973891409cbc09c37165f078a23d866d5b029ed36c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_029.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_029.ogg",
+      "bytes": 51503,
+      "sha256": "d6a72dd84af1948cef2964e477278186cab6f13c6255dee3f2805d01cebe9912"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_030.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_030.ogg",
+      "bytes": 45105,
+      "sha256": "a7cf78b1c263c49cff1b4c24c0e57cabb94b98f155ac46d0b82e44a06fc94024"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_031.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_031.ogg",
+      "bytes": 19692,
+      "sha256": "5ce187b8493bce8ce2555d402deccd9fb1132fc2f44dcec540af32b80886fe95"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_032.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_03_032.ogg",
+      "bytes": 55005,
+      "sha256": "0dedbd448d3d15bb3f788e64f19012ec137efa438c73fbe53c9937f3e87fbfa8"
     },
     {
       "key": "assets/audio/shloka_vaani/chandogya/chandogya_03_033.ogg",
@@ -29745,8 +29817,8 @@
     {
       "key": "assets/audio/shloka_vaani/manifest.json",
       "cloudPath": "audio/shloka_vaani/manifest.json",
-      "bytes": 537532,
-      "sha256": "1df5480d2be6fa0dd37043a1a136a44dad516b9004050d0ba567c05e4922b15e"
+      "bytes": 538708,
+      "sha256": "5bd0a4b0a66576486ee48a31d9bee9079f7b408feb5ec989fe1ce85d27ba0eb0"
     },
     {
       "key": "assets/audio/shloka_vaani/nirvana_shatkam/nirvana_shatkam_01_001.ogg",
