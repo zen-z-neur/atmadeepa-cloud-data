@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-14T15:46:27.406Z",
-  "totalRequiredBytes": 92153912,
-  "totalOnDemandBytes": 262967385,
+  "generatedAt": "2026-12-14T16:58:46.676Z",
+  "totalRequiredBytes": 92153872,
+  "totalOnDemandBytes": 268690538,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 310440,
-      "sha256": "0f6f8404587d7d2bc1c195dede98d84b7a4179b69d1c514d8f3d0a2039360986"
+      "bytes": 310400,
+      "sha256": "a897a126f8fed9daa2dde42d81d1aea7e209eb1591d4a5908826b4576143297b"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -85,8 +85,8 @@
     {
       "key": "assets/content/scriptures/durga_saptashati_chandi_path.json.gz",
       "cloudPath": "content/scriptures/durga_saptashati_chandi_path.json.gz",
-      "bytes": 519797,
-      "sha256": "143527ada96e6f941f77db3f82f159a1b7029d071c6f44d364e592da53aa43f7"
+      "bytes": 519816,
+      "sha256": "7467796ade5e506049d90929f442e1debd4e54d68406f91fc2660a173c441b51"
     },
     {
       "key": "assets/content/scriptures/garuda_purana_saroddhara.json.gz",
@@ -187,14 +187,14 @@
     {
       "key": "assets/content/search_index.json.gz",
       "cloudPath": "content/search_index.json.gz",
-      "bytes": 1108752,
-      "sha256": "fc950d7b424504c71bcb3d3f82e64439b5f6415ff40847d0ebc990369093d5ab"
+      "bytes": 1108749,
+      "sha256": "ad6b5e9ca00cfe67e332e09fd5d6aba6e125cbf9836989eb2ff554a5dba0a1a4"
     },
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7454849,
-      "sha256": "81edbac6dcddd4ac8c7b924577d74a69dacf9aaa885f2cbe0e8ed952faa13889"
+      "bytes": 7454833,
+      "sha256": "c5aa1e662c102f8759e267af241ec93a81d7de15e4e25a8b4886e77e7fe7ff54"
     },
     {
       "key": "assets/covers/aitareya.jpg",
@@ -16765,6 +16765,66 @@
       "sha256": "4d043a68b7123a0075a300ec6dc068fb9bdd19ca798b2bc0579b320073f9095e"
     },
     {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_001.ogg",
+      "bytes": 95609,
+      "sha256": "90ff7e4765e746a49feb60d27437bd87c3ce1c70c2c41d4f79b46c38c3ef853c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_002.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_002.ogg",
+      "bytes": 37517,
+      "sha256": "ea8ebb31a20150b785da5ce47fa50b87fae33392260c7ce38db0f8f4ed1ddaf9"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_003.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_003.ogg",
+      "bytes": 34330,
+      "sha256": "d2f96ce4dcf0ba4f74f598b70552d02dbdf49ef01ac0237e5c1f176306ecd611"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_004.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_004.ogg",
+      "bytes": 35403,
+      "sha256": "0142722bd3b5710103a8be38ebb2bfc3961a0e5eabf543550259eab4aa8a1e56"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_005.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_005.ogg",
+      "bytes": 35235,
+      "sha256": "cdaccf9987519deee41eafa46a57a2e917f4cd495d9c7ace23d1ba7b0673772b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_006.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_006.ogg",
+      "bytes": 32587,
+      "sha256": "a8ef253ad0db34eecbc8fdb73326de44b5efb2be5c7cc77c4bd1d64231e4ac7f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_007.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_007.ogg",
+      "bytes": 36732,
+      "sha256": "cbd44c180b0d83b52acb60396abd448e5b91c83a1d22768d0af6659f69558b60"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_008.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_008.ogg",
+      "bytes": 34220,
+      "sha256": "1c9a56c9c86fab6c151ee6a1e2e2544900704f78d966d9f57341405503264c48"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_009.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_009.ogg",
+      "bytes": 35251,
+      "sha256": "f00328d93af7b24591c86c354a9b4bb39fef4ae2e97e1691f66eb471c5f7b686"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_010.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_1001_010.ogg",
+      "bytes": 32779,
+      "sha256": "014cdc15b625e03435da4c440cab33107b87e57b34adde1e2679a3535a3d180c"
+    },
+    {
       "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_10_001.ogg",
       "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_10_001.ogg",
       "bytes": 38855,
@@ -16991,6 +17051,840 @@
       "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_007.ogg",
       "bytes": 33957,
       "sha256": "32b625b353f24276a1bbb2438f5c7d52489d05825b411774a82bd006b92a23c2"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_008.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_008.ogg",
+      "bytes": 36789,
+      "sha256": "60373dc138c39b35309b58b8fe8794829746a67ba538bda769b63127cfd936e2"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_009.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_009.ogg",
+      "bytes": 38521,
+      "sha256": "21ab01dcc4005e1fdc0776e8965249213aac8deba07d3f92e6cf59bb886f13b6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_010.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_010.ogg",
+      "bytes": 34514,
+      "sha256": "baacd75767e2a69afe90d2ccd8c4f9c09605608c9f1804a2ea3dd2afbf991a08"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_011.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_011.ogg",
+      "bytes": 36897,
+      "sha256": "7887f21e4a72be1e6ea28b6a30203ae98e4d4585ba41154ef351cc61dc1d41e3"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_012.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_012.ogg",
+      "bytes": 35141,
+      "sha256": "dd73bed4354dcf870a7eb444c15667e78754d437da85d2c7e21fc2dca9df4c26"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_013.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_013.ogg",
+      "bytes": 41105,
+      "sha256": "3eee86b6de44d086c36890e6c2cb44b92f78a6b48879a18d30c2abbc191f28d6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_014.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_014.ogg",
+      "bytes": 33422,
+      "sha256": "07da86ede3d6dd96f8c6c706eb26023fca18a5465f431f00de0604b4b557e07a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_015.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_015.ogg",
+      "bytes": 39316,
+      "sha256": "f79bf30f02f3387a427d33ca7ae18e28045e4ac0462f5f4ba49b2b0d2f5490a6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_016.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_016.ogg",
+      "bytes": 32363,
+      "sha256": "3840cace5acbadc5fd0296accdad611c55860308a8d1cf51309dbd2b9f7fe69b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_017.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_017.ogg",
+      "bytes": 37692,
+      "sha256": "991810f8c7cc34b764617ed81ef91d32c84077939b5732fb96bf28d3418120a3"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_018.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_018.ogg",
+      "bytes": 33364,
+      "sha256": "aed6573ae7b4e7555acf198bc080ee03fb4c9d70d337f88c59db0f37e68454b6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_019.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_019.ogg",
+      "bytes": 39029,
+      "sha256": "4d7f49ab9ec253210c88505173a23b1129b6113bca7d2afb602ae2cdf97a6f8f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_020.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_020.ogg",
+      "bytes": 34488,
+      "sha256": "59830b1b8ab40dcbed7dba1f6280c4e7dc5d283e6639149b9ba811eb9b399022"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_021.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_021.ogg",
+      "bytes": 38884,
+      "sha256": "b256032d102e77d004dbbccab6289cf29203a62be768fbff80665df098c016ab"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_022.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_022.ogg",
+      "bytes": 33381,
+      "sha256": "be9345a894c9d72d772ef7d86d0720c8ab5a151a983f5eaee70a5f105d8109bc"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_023.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_023.ogg",
+      "bytes": 34469,
+      "sha256": "1eb78aba39c8622db9450b19cbe93ddbc4ac413483e00e02f2081a182b90366f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_024.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_024.ogg",
+      "bytes": 34814,
+      "sha256": "1fc6a961f9edf474dbc1042c9936e2ddf763d2df8d942623729ea070e78fc8dc"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_025.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_025.ogg",
+      "bytes": 30383,
+      "sha256": "acc149fb48fc0d25eca942409e6ac370de804bf26f573153df994ba458edad9c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_026.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_026.ogg",
+      "bytes": 35366,
+      "sha256": "c8c9c48e03d8acf5bdc4d8ee05b28196ccf55e246266d8da19cf0a6a67146bc4"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_027.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_027.ogg",
+      "bytes": 45945,
+      "sha256": "397329bb545fd00e8de1ca2d9e1b1fff5406a344ad028b9cc0ce160d5b5d3007"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_028.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_028.ogg",
+      "bytes": 36997,
+      "sha256": "a0cc46a3a3b11c3534b45f188d9bd37e50b9530cda24c72eb61649062a6c2ca0"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_029.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_029.ogg",
+      "bytes": 35385,
+      "sha256": "feb2fd557a5d36d81246f9c67506f2c6e282bb838477a510c593fbb692ae691b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_030.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_030.ogg",
+      "bytes": 34944,
+      "sha256": "7279e227f889533a462b1057d3a32b9ff4c4a04e18b85374bbaf544ed5c945f7"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_031.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_031.ogg",
+      "bytes": 52642,
+      "sha256": "0e3199c023f2a411dcfe4cb8abaf0a6d95d3d1a6870f28f91c3cf4a5c8b60b5a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_032.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_032.ogg",
+      "bytes": 32935,
+      "sha256": "56da3a92e8e1f585865e8dc513d3b687919d52256c64149870501c1c97b58d2e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_033.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_033.ogg",
+      "bytes": 48421,
+      "sha256": "41ede81367d3cb37bc22f2128a8a6e8b3ce28d879e4d8f636506fbef2950a550"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_034.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_034.ogg",
+      "bytes": 38222,
+      "sha256": "1442a5cba95f0c837ca861aeb130afc1068147f479f1999c5bc3580428a9389f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_035.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_035.ogg",
+      "bytes": 48021,
+      "sha256": "3f4326d9ac0d04978504a5f6ef98fbd5d62bfa0a43cd667fc137a2167790cb2e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_036.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_036.ogg",
+      "bytes": 38022,
+      "sha256": "5a54fb41239bc6ec4fd4c0b78932a98aba0d131d595aca4c055b425866476b31"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_037.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_037.ogg",
+      "bytes": 30763,
+      "sha256": "c84f04e96738636be472fabe28fc76d4b792af6d7e4a33d0138b57eda76952b9"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_038.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_038.ogg",
+      "bytes": 49175,
+      "sha256": "4ad6765513752b36b2125cdad8302cacf47de7fa8987794587993988ef08c97c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_039.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_039.ogg",
+      "bytes": 39195,
+      "sha256": "278b2bbd91595a0a8518de28e4432e0ec9545384d4fb15781390fc2e6859951a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_040.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_040.ogg",
+      "bytes": 46264,
+      "sha256": "18b85619657b2592939aadbf8e5e497b946cb3e4c37306685e29f9fd17b2554f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_041.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_041.ogg",
+      "bytes": 36675,
+      "sha256": "43b09026a1e558d4388942d68cb5db2aa46707585c36b103f5afa2a2a40fa335"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_042.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_042.ogg",
+      "bytes": 32036,
+      "sha256": "5485ea9681542e1141e4c7af3d937deee4adf6b9b9fe600027ac1ffadfc97e5c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_043.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_043.ogg",
+      "bytes": 34062,
+      "sha256": "56d4f037b16a3a3e9841b03790ec302c79f52de584124c55d7738583e4ba7126"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_044.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_044.ogg",
+      "bytes": 34777,
+      "sha256": "ff70e1b1368320cd1111a4c433211c2d510e63d6c3423f240eb6bf53a1c89b06"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_045.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_045.ogg",
+      "bytes": 36792,
+      "sha256": "0c225feb9a40c21b8bc6576457f05b18937b4df1948cb87409151c39a694afda"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_046.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_046.ogg",
+      "bytes": 33153,
+      "sha256": "03e313891f9ddad9b90a115014f28f69f15c1252dfa4cd1e12d26e55de675205"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_047.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_047.ogg",
+      "bytes": 37724,
+      "sha256": "a2fce2419585674fb357f35d84746610dc3459f035493c92ff1154e8b32bd4a1"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_048.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_048.ogg",
+      "bytes": 31332,
+      "sha256": "1b380d33045b21170673f589d514c6f0052e95c44c2a2190db7c1e41b19ae355"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_049.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_049.ogg",
+      "bytes": 33482,
+      "sha256": "50603fa52ce530d24f93fbb5b7071229b589b8185b45452b80523859d1c53694"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_050.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_050.ogg",
+      "bytes": 42226,
+      "sha256": "cea3f98659185b1c15f126d36c0dd6ad4ea449540a54954fa44fa325b6a85eb8"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_051.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_051.ogg",
+      "bytes": 34179,
+      "sha256": "4ec826e70db05d4ff1fd6a939dc12b74e9646c7df85b6b3d45dd0ddf628ed2ae"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_052.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_052.ogg",
+      "bytes": 36841,
+      "sha256": "3b21e42a1feca8fa80ce6ab4db1817ee4ee72d9cf3b4db90a43ce231d694819d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_053.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_053.ogg",
+      "bytes": 35117,
+      "sha256": "a2d9064da4f0f3870a7f9893adee1ef98285fc721a60a757acee9a1606372c22"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_054.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_11_054.ogg",
+      "bytes": 35532,
+      "sha256": "23825a396c597b4695efbb980d3e4f0d9fe5606759f91cc4ca79e9e02ea4285b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_001.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_001.ogg",
+      "bytes": 38790,
+      "sha256": "59dfc1f7c56c7b777246ea1b28952e5ed8a57b0b5946205510b4065b4945e2d8"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_002.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_002.ogg",
+      "bytes": 39666,
+      "sha256": "f07edf08be75b820406999cc9be367fb4bdfcad20b4026960f0c0285bde285cc"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_003.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_003.ogg",
+      "bytes": 37311,
+      "sha256": "3009b3b960cc219547a5d418ccd9ebe4e05b4a09d2f3ecf1c65ced74054c3c53"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_004.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_004.ogg",
+      "bytes": 39513,
+      "sha256": "01a8c846da566002224584d79f2342018733fe722fa99660a5dfc6768eb0f217"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_005.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_005.ogg",
+      "bytes": 37346,
+      "sha256": "c69af3ea1b9eecd21e261477e4d79ea972f4d0ba1c15453cdfd4d8a216aa43ea"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_006.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_006.ogg",
+      "bytes": 55228,
+      "sha256": "4f161ac93d6752991934987900349541205d836eb12b6544a26bed6dcfc1f50a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_007.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_007.ogg",
+      "bytes": 55805,
+      "sha256": "44bef49c71ef20394ad43d77046f865fdf4c63a0e4af6dff363e57d3056da0ac"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_008.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_008.ogg",
+      "bytes": 59379,
+      "sha256": "baf642f290d9cc1b4eca0d6098f8b5c51c4c0be594e2e89035b2c4be3a33fb71"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_009.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_009.ogg",
+      "bytes": 57416,
+      "sha256": "478c4fc6c8f468790e3456b6d6142c3097d7e00fe04d312c964fdcc7d2cc6f9d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_010.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_010.ogg",
+      "bytes": 56314,
+      "sha256": "ece5b7f297f01b85012c5fe69da40694f94444af1f9bdfd769cedc0639da08d5"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_011.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_011.ogg",
+      "bytes": 42573,
+      "sha256": "4dc32b8d6b2af4eb6b7038822757501edc3a8bbbf0d8ea47c55dcb2c18b0af5c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_012.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_012.ogg",
+      "bytes": 34778,
+      "sha256": "02287a12c2da4e6efc5fa431d0cc738f0c373152caf274c21aeae95634154b5a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_013.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_013.ogg",
+      "bytes": 34025,
+      "sha256": "94e6efcfc27a18274f78fec0ab5f74064351e395d603b4a7914be1130524d56f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_014.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_014.ogg",
+      "bytes": 57847,
+      "sha256": "77186a016d43ae88a0d57131e69f6d667f327a05aca08c8e348f368377f666a7"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_015.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_015.ogg",
+      "bytes": 33435,
+      "sha256": "4b8be203cbbc06f0fda3f5b0e29af99c063cfa27f014467e102edd1f3b36604e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_016.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_016.ogg",
+      "bytes": 37313,
+      "sha256": "7e0736760718f9790ef958cfc1a6d3d9a93e254545ba16ca7c5c86ed95288d70"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_017.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_017.ogg",
+      "bytes": 37748,
+      "sha256": "ad221d6c0d4036472e1f501af16c77520feae0cb65ff4195121bb4fb18f217db"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_018.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_018.ogg",
+      "bytes": 38439,
+      "sha256": "9608768bbb586a39eb175ba2ecabccdd8363ed22b4a6e82acf4c781dcde67b46"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_019.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_019.ogg",
+      "bytes": 36929,
+      "sha256": "ed00fd84b2e36ffb0acb4f7d4a9d7685bf59866873b349addeba03a78497715d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_020.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_020.ogg",
+      "bytes": 33468,
+      "sha256": "f878902ecb55aae845d2d1a30442bb75d39334d0213b1ff99db3d05fda53dafc"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_021.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_021.ogg",
+      "bytes": 41367,
+      "sha256": "3a79e2967326c1854b5a647eeea2677ce93ff32e8580455cf18dfbea081526b2"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_022.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_022.ogg",
+      "bytes": 36269,
+      "sha256": "7e1216d2ec5dd3b964c985c09571033ed490bfd3a37418f9534bd9ad05353e07"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_023.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_023.ogg",
+      "bytes": 33921,
+      "sha256": "58708cabebc99252070321910195a1d240d9325de6b5af3081443745d3a99ba9"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_024.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_024.ogg",
+      "bytes": 37528,
+      "sha256": "302e8b53e2e3731cc28c0665ace16c34a3bdbddd727049c354dc1a4a7e310740"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_025.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_025.ogg",
+      "bytes": 37413,
+      "sha256": "e9f090ffdf849d3bc3c6938b77fec4c9baf7f8e8890fef3ef09713d3a67d16cd"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_026.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_026.ogg",
+      "bytes": 36838,
+      "sha256": "93f8103b1d280050e906a187efb3139e0f91fd28b5eba4b16fd82a4effd18503"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_027.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_027.ogg",
+      "bytes": 8341,
+      "sha256": "15c08e78b258ccbac1b3779cb456e2b0a7c39ae2714b105d42036c7ac8acdac3"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_028.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_028.ogg",
+      "bytes": 38199,
+      "sha256": "f8127f9eef73451f320fc5206d1e9f3af162f7e417d0bc5be49d0037bfc44946"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_029.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_029.ogg",
+      "bytes": 38772,
+      "sha256": "9835b12268749dc51354add48fcbd680628a45c73c897794048e3a5fa8d4a804"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_030.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_030.ogg",
+      "bytes": 40628,
+      "sha256": "1a8f3e30f9ff75abd3b1711918bad67ada6b18eeadc2246144c2efb5a3f8c2d5"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_031.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_031.ogg",
+      "bytes": 8341,
+      "sha256": "0b29929fdf32229e449da73d8d246a88ec9d69ebc7924d44c535a1732874870f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_032.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_032.ogg",
+      "bytes": 37323,
+      "sha256": "92da34b4d57fcdcb97dc808ff59ad02449d1ac93d7bc9ec0bdae27ffd2303721"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_033.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_033.ogg",
+      "bytes": 37620,
+      "sha256": "04429b054e0592d6baeaa5bd492b7e9795332749ab31b838fafe2935b6457e1a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_034.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_034.ogg",
+      "bytes": 32377,
+      "sha256": "97c7978fbc475583bd517cfdd7b43c8705757144ee488c0e57d0944dd83ad96f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_035.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_035.ogg",
+      "bytes": 36228,
+      "sha256": "76c25be5dd1ca728875abdd2dfd18e60085cba93ea82055ac8a28fd035721b12"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_036.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_036.ogg",
+      "bytes": 34141,
+      "sha256": "042b6665ddc79fbdcb2feffbc252b80131d2a8ff4d20d7a53df20c28f8372947"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_037.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_037.ogg",
+      "bytes": 37847,
+      "sha256": "eb4eccc2abcb1dfbff682ad589e54088253e16d6c27f6824cd762fc47484ee7d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_038.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_038.ogg",
+      "bytes": 39372,
+      "sha256": "13a64434c259527aa4ce20c86aac92b8f8f8a470a4114c2d50900b078b871552"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_039.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_039.ogg",
+      "bytes": 38859,
+      "sha256": "e86e965a40962cebe7d8bd2d377a9eb2fd20edaba05a1a40163a1fe1b7e68cfb"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_040.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_040.ogg",
+      "bytes": 37855,
+      "sha256": "69edf5c3151b422ac37a0b5ea14a44a248dafcea036089ec492385365ef069a4"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_041.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_12_041.ogg",
+      "bytes": 32884,
+      "sha256": "1f8f8db4e8feac947c2da88cc45f28b82fe1cb323394950c8fab080382ba4238"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_001.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_001.ogg",
+      "bytes": 38544,
+      "sha256": "4aaf5a876e58c90f12457a61e045569c30a4c1858e6b43216098cba65c55ac38"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_002.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_002.ogg",
+      "bytes": 31306,
+      "sha256": "7f63ab00456f836731341916e3b8d01d6deb2cff15d0bee824bd8316d03178a4"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_003.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_003.ogg",
+      "bytes": 35721,
+      "sha256": "4e4c78e6a3871fc028ea8ae50e526aeedd7312934a99114b33917a1919099864"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_004.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_004.ogg",
+      "bytes": 36992,
+      "sha256": "85b886126d903bb7c156e6629f0398982463ce5937c5ea017e3b9b4a9afef314"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_005.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_005.ogg",
+      "bytes": 36247,
+      "sha256": "353d0e12c5b063a9fe184cd2b6469d5219c96260740092943a86c22dc977b0db"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_006.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_006.ogg",
+      "bytes": 40088,
+      "sha256": "170a24cb561dd9cdd079f5129a6b9eaef0590d622a4a8a0711f593c114862d7b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_007.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_007.ogg",
+      "bytes": 36786,
+      "sha256": "f4a76896632e691d651dbd65bfb4f0123b7cd1ca8e73808845d18b4b557ffb8e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_008.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_008.ogg",
+      "bytes": 36565,
+      "sha256": "6d362e6d815adb224419a21646e073d6c51c68203f12aaa5360218c6fb195d91"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_009.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_009.ogg",
+      "bytes": 32558,
+      "sha256": "e514a47c35add1b9f49644229265b4c0b11b8e74246769dd34229fd6998fb045"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_010.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_010.ogg",
+      "bytes": 34210,
+      "sha256": "8956c364ec7ddc45cd538dee14dff77b635b5ccb929dbf211c105b196eec5c26"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_011.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_011.ogg",
+      "bytes": 37384,
+      "sha256": "b49776035d5f4391a5f33824fb269cebc2ae691a45ac221f57b15943e2355699"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_012.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_012.ogg",
+      "bytes": 38746,
+      "sha256": "e4a11c35a8d744acd125cd116e7c0a564c7ce4edffffb3f5dc775c9d7950f6fe"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_013.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_013.ogg",
+      "bytes": 31557,
+      "sha256": "0fdf47d6ef773e675368529f103ad652d6d557c37aa75e8422b7d1410e0f153f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_014.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_014.ogg",
+      "bytes": 36355,
+      "sha256": "0933eb3463230b2e4841421690eca118ed3e2765f91bac0358e9d9a0be27b675"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_015.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_015.ogg",
+      "bytes": 33182,
+      "sha256": "c1c35c370d4ef811d2f568dc2344e0725e40f60cd466fe67db8cd2ffabd3ff51"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_016.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_016.ogg",
+      "bytes": 39751,
+      "sha256": "270bd7c2c352a4e4da1811e8e30b6c3c922b438cb5518c5bd46f6d933dec1764"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_017.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_017.ogg",
+      "bytes": 35339,
+      "sha256": "8ca6a5cbd6b31406f8ab68ba51fbc87fdc5553409d298bd0f499a51afcb54a89"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_018.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_018.ogg",
+      "bytes": 36898,
+      "sha256": "1b88c4800a13e1a50ff3735e1bcce6f0b993e3041df85ad8bff0311775093203"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_019.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_019.ogg",
+      "bytes": 35215,
+      "sha256": "ecc3b213fea117994490c0b33c71c1a87d50bdb9edce18b6e0c22102204da62e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_020.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_020.ogg",
+      "bytes": 25959,
+      "sha256": "592e4891406ee303af82a23307bbf86562832c6deb31a79b12905380cf750671"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_021.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_021.ogg",
+      "bytes": 34843,
+      "sha256": "166a7ffb48c6d96ec2e7e70dd7d3dab1f6cf421c356629d9ef6946f0f8b80229"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_022.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_022.ogg",
+      "bytes": 38197,
+      "sha256": "56bf7dbba407caed9a6cbc291859bf7fd9a9f39c33a4595d802a3888d96a8803"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_023.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_023.ogg",
+      "bytes": 39682,
+      "sha256": "64554c6f9c54f8af2e2486f1d266262619a968eec7e55c03fbf31fce085929d3"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_024.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_024.ogg",
+      "bytes": 37768,
+      "sha256": "af94f05e3da7b9d2886c70c1e2649db60f99f32cfa6b248cd5d1aea690a3dd43"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_025.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_025.ogg",
+      "bytes": 41704,
+      "sha256": "f51acc5a8d6986983a04173e3678bd0af2d231220e92947901075dccb868a874"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_026.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_026.ogg",
+      "bytes": 38813,
+      "sha256": "ffdfc0f98b62bde43325c6f89cfb53b1b990c317c37d342d70a0f342b2603b27"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_027.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_027.ogg",
+      "bytes": 37996,
+      "sha256": "49f6ecdf498f693c0cfabb4ed5ddda58b3a0056671c9e7f6bcbcf768e4ac1cce"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_028.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_028.ogg",
+      "bytes": 39819,
+      "sha256": "fece8f5520e16006cbfbb0fb9ffd2bbb59cdf1b4539eea7c28060231add18b61"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_029.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_029.ogg",
+      "bytes": 32595,
+      "sha256": "3d467fa5340954adb82e86d6a2238f2af93904ea9bcc0ebea40fe71024af9d79"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_030.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_030.ogg",
+      "bytes": 37832,
+      "sha256": "a457d11b1e6f17c680b807945b7206abb00453ca6b60988db02f6b38f3d2adbb"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_031.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_031.ogg",
+      "bytes": 37777,
+      "sha256": "b972d98b66f25e663d64ca5e468f7355156c9e1b7b05a01e4888eaf4725359cd"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_032.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_032.ogg",
+      "bytes": 41187,
+      "sha256": "3623bea51de18290b358958305940e9226f6e127716a00f5b0c1134bc983aeaa"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_033.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_033.ogg",
+      "bytes": 33277,
+      "sha256": "55fbc700b6a5f85e85cd853d5bc68cecff8f4bf55c898ee19afe314cb2b87a7e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_034.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_034.ogg",
+      "bytes": 39647,
+      "sha256": "b6b4c643f16db7b07619aa3e2920932bbaa98566bb4d16d796bad1b352a13bd9"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_035.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_035.ogg",
+      "bytes": 37819,
+      "sha256": "af99f6ae14f817c5dcb9964ef9832e3a5f3da6032c52acdb533a932abee6a083"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_036.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_036.ogg",
+      "bytes": 39259,
+      "sha256": "1c7554cfd3e1d0143052b5ab248ed5927eb2afe7d553ad1f8d84a6b3ecd87b3d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_037.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_037.ogg",
+      "bytes": 34271,
+      "sha256": "8383cc98ff15b9ae2cb9c967bb25a41974d58df1c03eaa18afba49a7028984e3"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_038.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_038.ogg",
+      "bytes": 35163,
+      "sha256": "9336027d877e09ed0014cfc690cc52101679dc05e5c32ebed0a6dd1ef06cd3f8"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_039.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_13_039.ogg",
+      "bytes": 38234,
+      "sha256": "1514725c809f93239bb2d9dea051787ceb7fa260467d66d7404b28674423b3ba"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_001.ogg",
+      "bytes": 46672,
+      "sha256": "91cce3ed1a1740633096eb341312cdc525070735b68fb1f21b3071afc21a6e92"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_002.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_002.ogg",
+      "bytes": 44417,
+      "sha256": "4e5ace309e372f0d0b373d0f3a70cb1b6edfa60db1626c0685d2dec5b4483f69"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_003.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_003.ogg",
+      "bytes": 43929,
+      "sha256": "f5b968d74099c898cf0df815a36633e18d6c4a5e0be760a79edf878e7080a5df"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_004.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_004.ogg",
+      "bytes": 43872,
+      "sha256": "08001c0e89760caea4799f388b5e05a118db94c6b3b2b9ef23c6240b41cf5400"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_005.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_005.ogg",
+      "bytes": 45888,
+      "sha256": "5cea5c8a2c428f9be79cf219e5ab91483574c32ab283de167f09537b39dcd29f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_006.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_006.ogg",
+      "bytes": 44643,
+      "sha256": "00c5f1acb29e1445fb3a5f2678070404c82a9aedc525c4d352bb6c6f855d2703"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_007.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_007.ogg",
+      "bytes": 42250,
+      "sha256": "1b5e258d1946d53de6f6b79b61d17950490cb763c4e444bf311f7263ff72a6ac"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_008.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_008.ogg",
+      "bytes": 43309,
+      "sha256": "8e84f873cd1de24a0d58a865177986f6053516a1b8cf42be7b62f158bd43812a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_009.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_009.ogg",
+      "bytes": 41421,
+      "sha256": "2a71e86f55d7ef714bb6365845fab9d125080e616c0c35723a7130c361108c23"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_010.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_010.ogg",
+      "bytes": 47143,
+      "sha256": "9c9cb4f7bad83631327ec22fbc23f05366faded5b7bb96773f1649c2dbe5769b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_011.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_011.ogg",
+      "bytes": 44283,
+      "sha256": "f23732243155a066e089c04dd8a6d1c185b02602d564339e920ab37c12859ee8"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_012.ogg",
+      "cloudPath": "audio/shloka_vaani/durga_saptashati_chandi_path/durga_saptashati_chandi_path_3001_012.ogg",
+      "bytes": 43037,
+      "sha256": "20c4ad613b81f079decaf01d4a8a8a87fb8a3c995db6f3000eab8b4114c0ec7a"
     },
     {
       "key": "assets/audio/shloka_vaani/garuda_purana_saroddhara/garuda_purana_saroddhara_01_001.ogg",
@@ -28701,8 +29595,8 @@
     {
       "key": "assets/audio/shloka_vaani/manifest.json",
       "cloudPath": "audio/shloka_vaani/manifest.json",
-      "bytes": 509719,
-      "sha256": "4921eea4344e0ff45fa0e2f4824eac75ca3d673f44e18643d21ea46471a945fd"
+      "bytes": 530816,
+      "sha256": "27ab89ae24c737d7da0759d0906ab34e0ec62d981749d95037f32711826afeab"
     },
     {
       "key": "assets/audio/shloka_vaani/nirvana_shatkam/nirvana_shatkam_01_001.ogg",
