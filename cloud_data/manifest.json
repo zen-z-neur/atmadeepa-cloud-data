@@ -7,8 +7,8 @@
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 310415,
-      "sha256": "57d68b4615aa5ac93b0d10f81af60d72e3b0db523bf67b61a47e8f9c2cce4664"
+      "bytes": 311453,
+      "sha256": "a374c67546f2715e9ed58facede917f9180ffd4ed1a094a1443d7fc88fa5eb30"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -193,8 +193,8 @@
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7454847,
-      "sha256": "97b4fc313f10c7440ef2cc0b787cee7f9c36f70dcde1422ad20ce1c7ec85dfab"
+      "bytes": 7491908,
+      "sha256": "a335f5363b6240499b2c2aecf3bae2e4125e050886a458f6fed8cb6dd7c3460f"
     },
     {
       "key": "assets/covers/aitareya.webp",
