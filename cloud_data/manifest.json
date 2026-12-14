@@ -1,8 +1,8 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-14T16:58:46.676Z",
-  "totalRequiredBytes": 92153872,
-  "totalOnDemandBytes": 268690538,
+  "generatedAt": "2026-12-14T17:03:38.515Z",
+  "totalRequiredBytes": 91946972,
+  "totalOnDemandBytes": 269130554,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
@@ -201,12 +201,6 @@
       "cloudPath": "covers/aitareya.jpg",
       "bytes": 759372,
       "sha256": "6d38dfccca8b6b18b4dbc8a224755ef865a40e3a1982a72953906f5bdbc1c413"
-    },
-    {
-      "key": "assets/covers/aitareya.png",
-      "cloudPath": "covers/aitareya.png",
-      "bytes": 206900,
-      "sha256": "ca3b9fd817b7cab4303ba8bc817e61bea865717fb30cc837345a2e99433b3607"
     },
     {
       "key": "assets/covers/aitareya.webp",
@@ -4373,6 +4367,12 @@
       "cloudPath": "audio/shloka_vaani/atmabodha/atmabodha_03_010.ogg",
       "bytes": 35063,
       "sha256": "8ee6b0949736ff433e7bca846359aca262f42a135f094cd7861e0e8a522d35a2"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/atmabodha/atmabodha_03_011.ogg",
+      "cloudPath": "audio/shloka_vaani/atmabodha/atmabodha_03_011.ogg",
+      "bytes": 33358,
+      "sha256": "2e84c40116e7e510598e588651f31f63c1594b4ec39c1035ed5e64b495af0a90"
     },
     {
       "key": "assets/audio/shloka_vaani/atmabodha/atmabodha_04_001.ogg",
@@ -10991,6 +10991,48 @@
       "cloudPath": "audio/shloka_vaani/chandogya/chandogya_02_023.ogg",
       "bytes": 46075,
       "sha256": "5edc2d9f6f288696f9eccc65990216cae2ea59372bf76f0d73330593938ee2d5"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_02_024.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_02_024.ogg",
+      "bytes": 53254,
+      "sha256": "bdfaedf0411cbd8a1d8755a47d251573627035e4a278f810627bcb6fff39d0ba"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_02_025.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_02_025.ogg",
+      "bytes": 46518,
+      "sha256": "d64fe6137bab962456dd5982cb03fd9d03604772d0f0d88cda52d9bde9c25eee"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_02_026.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_02_026.ogg",
+      "bytes": 52989,
+      "sha256": "aa7bc6d10f7fc10a415a03357214b5d6c3ff0614dc478b6942ad2c1ad671cd5f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_02_027.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_02_027.ogg",
+      "bytes": 57141,
+      "sha256": "ec78261abeea3b035ead0b41c0b5ca56c0b39f7e25e6d83ddd0bf751a011e7c7"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_02_028.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_02_028.ogg",
+      "bytes": 53757,
+      "sha256": "d6296b89b52113a3c5d641c7bfc99bc2fa642910ab63060ff8bea5d4f99e4441"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_02_029.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_02_029.ogg",
+      "bytes": 39389,
+      "sha256": "0971f4101262af85c77cf018af949792b87e1f0ddae5de0e6eaf62044d4b025a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/chandogya/chandogya_02_030.ogg",
+      "cloudPath": "audio/shloka_vaani/chandogya/chandogya_02_030.ogg",
+      "bytes": 25249,
+      "sha256": "ed01de9e2bea0f986c5f6da1fbf7ee3cace882c60a9bc81c297de81a063553b4"
     },
     {
       "key": "assets/audio/shloka_vaani/chandogya/chandogya_02_058.ogg",
@@ -29595,8 +29637,8 @@
     {
       "key": "assets/audio/shloka_vaani/manifest.json",
       "cloudPath": "audio/shloka_vaani/manifest.json",
-      "bytes": 530816,
-      "sha256": "27ab89ae24c737d7da0759d0906ab34e0ec62d981749d95037f32711826afeab"
+      "bytes": 531736,
+      "sha256": "564e802fed52a518614ebd95da4b4f6e7502cb0f62e8bdf16ca00e1da2ae8f01"
     },
     {
       "key": "assets/audio/shloka_vaani/nirvana_shatkam/nirvana_shatkam_01_001.ogg",
@@ -30827,6 +30869,18 @@
       "cloudPath": "audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_1001_003.ogg",
       "bytes": 35288,
       "sha256": "555991e5289c027b11606f4fb7e2ae3d2706ac7b0640829c805442d90f438154"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_3001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_3001_001.ogg",
+      "bytes": 39170,
+      "sha256": "695a2b2011a7daa1263c8643629c94b8f09f38d32def221fabb523d40e3b4cd8"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_3001_002.ogg",
+      "cloudPath": "audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_3001_002.ogg",
+      "bytes": 38271,
+      "sha256": "8f1062e319921572ab996e7f3a7ade1ed0ddeb91f1db740305eb2d041ce0a25c"
     },
     {
       "key": "assets/audio/shloka_vaani/prashna/prashna_01_001.ogg",

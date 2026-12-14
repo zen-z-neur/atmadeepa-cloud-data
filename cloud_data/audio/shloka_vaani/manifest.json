@@ -513,6 +513,7 @@
     "atmabodha_03_008": "assets/audio/shloka_vaani/atmabodha/atmabodha_03_008.ogg",
     "atmabodha_03_009": "assets/audio/shloka_vaani/atmabodha/atmabodha_03_009.ogg",
     "atmabodha_03_010": "assets/audio/shloka_vaani/atmabodha/atmabodha_03_010.ogg",
+    "atmabodha_03_011": "assets/audio/shloka_vaani/atmabodha/atmabodha_03_011.ogg",
     "atmabodha_04_001": "assets/audio/shloka_vaani/atmabodha/atmabodha_04_001.ogg",
     "atmabodha_04_002": "assets/audio/shloka_vaani/atmabodha/atmabodha_04_002.ogg",
     "atmabodha_04_003": "assets/audio/shloka_vaani/atmabodha/atmabodha_04_003.ogg",
@@ -1626,6 +1627,13 @@
     "chandogya_02_021": "assets/audio/shloka_vaani/chandogya/chandogya_02_021.ogg",
     "chandogya_02_022": "assets/audio/shloka_vaani/chandogya/chandogya_02_022.ogg",
     "chandogya_02_023": "assets/audio/shloka_vaani/chandogya/chandogya_02_023.ogg",
+    "chandogya_02_024": "assets/audio/shloka_vaani/chandogya/chandogya_02_024.ogg",
+    "chandogya_02_025": "assets/audio/shloka_vaani/chandogya/chandogya_02_025.ogg",
+    "chandogya_02_026": "assets/audio/shloka_vaani/chandogya/chandogya_02_026.ogg",
+    "chandogya_02_027": "assets/audio/shloka_vaani/chandogya/chandogya_02_027.ogg",
+    "chandogya_02_028": "assets/audio/shloka_vaani/chandogya/chandogya_02_028.ogg",
+    "chandogya_02_029": "assets/audio/shloka_vaani/chandogya/chandogya_02_029.ogg",
+    "chandogya_02_030": "assets/audio/shloka_vaani/chandogya/chandogya_02_030.ogg",
     "chandogya_02_058": "assets/audio/shloka_vaani/chandogya/chandogya_02_058.ogg",
     "chandogya_03_033": "assets/audio/shloka_vaani/chandogya/chandogya_03_033.ogg",
     "chandogya_03_034": "assets/audio/shloka_vaani/chandogya/chandogya_03_034.ogg",
@@ -4948,7 +4956,9 @@
     "patanjali_yoga_sutras_04_034": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_04_034.ogg",
     "patanjali_yoga_sutras_1001_001": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_1001_001.ogg",
     "patanjali_yoga_sutras_1001_002": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_1001_002.ogg",
-    "patanjali_yoga_sutras_1001_003": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_1001_003.ogg"
+    "patanjali_yoga_sutras_1001_003": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_1001_003.ogg",
+    "patanjali_yoga_sutras_3001_001": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_3001_001.ogg",
+    "patanjali_yoga_sutras_3001_002": "assets/audio/shloka_vaani/patanjali_yoga_sutras/patanjali_yoga_sutras_3001_002.ogg"
   },
   "prashna": {
     "prashna_01_001": "assets/audio/shloka_vaani/prashna/prashna_01_001.ogg",
