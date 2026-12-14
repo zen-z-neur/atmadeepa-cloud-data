@@ -7,8 +7,8 @@
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 310419,
-      "sha256": "168dfd52df6087eaaaa0640470e3ccb3e8334971f1fdc7594c9c4ef0a74f6c97"
+      "bytes": 310289,
+      "sha256": "d825e6eee82b5ca9ab73e0748553781e4d6332e8cb46261c1cfdc88f6f3a9ac5"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -85,14 +85,14 @@
     {
       "key": "assets/content/scriptures/durga_saptashati_chandi_path.json.gz",
       "cloudPath": "content/scriptures/durga_saptashati_chandi_path.json.gz",
-      "bytes": 519816,
-      "sha256": "7467796ade5e506049d90929f442e1debd4e54d68406f91fc2660a173c441b51"
+      "bytes": 519722,
+      "sha256": "ca797702404d53094a3cf8f1811e8f0d98a45382b7921c40e992ec0aea679e4f"
     },
     {
       "key": "assets/content/scriptures/garuda_purana_saroddhara.json.gz",
       "cloudPath": "content/scriptures/garuda_purana_saroddhara.json.gz",
-      "bytes": 2009671,
-      "sha256": "ddc4fe2d1cc77bed265aac89f156fafe2d671f4ed836e4abeaedd769464cf36c"
+      "bytes": 1981427,
+      "sha256": "95f2840dfa712de8a1aead4e60055203e424df5ba1ff175ae64465d8f89ca86e"
     },
     {
       "key": "assets/content/scriptures/gita.json.gz",
@@ -145,8 +145,8 @@
     {
       "key": "assets/content/scriptures/patanjali_yoga_sutras.json.gz",
       "cloudPath": "content/scriptures/patanjali_yoga_sutras.json.gz",
-      "bytes": 240375,
-      "sha256": "1bd9ac7cb386850baa2f578db78563f2aed11c8c8e5050567f06fd5337b3b22c"
+      "bytes": 68348,
+      "sha256": "2b8304fa8d5087cf5a823fa57b6713bece3a6699031e731c64091ee6bc997939"
     },
     {
       "key": "assets/content/scriptures/prashna.json.gz",
@@ -187,14 +187,14 @@
     {
       "key": "assets/content/search_index.json.gz",
       "cloudPath": "content/search_index.json.gz",
-      "bytes": 1108749,
-      "sha256": "ad6b5e9ca00cfe67e332e09fd5d6aba6e125cbf9836989eb2ff554a5dba0a1a4"
+      "bytes": 1096411,
+      "sha256": "1a7f566f184bd6812658d70d0e36773373f0b74ba83d644a2f51a29b2ffd5d2e"
     },
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7454848,
-      "sha256": "f70367ea73fbb0f12eb5ad5cb1613609c6f849f77998be2b3e5291b4e008734c"
+      "bytes": 7254944,
+      "sha256": "40968db0e5b360eeade013fb560ff24f89191ebc9003bb4eb6201c068f437e52"
     },
     {
       "key": "assets/covers/aitareya.webp",
