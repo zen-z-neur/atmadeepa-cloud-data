@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-14T17:23:13.118Z",
-  "totalRequiredBytes": 63224824,
+  "generatedAt": "2026-12-14T17:43:36.953Z",
+  "totalRequiredBytes": 59969919,
   "totalOnDemandBytes": 272805053,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 310419,
-      "sha256": "168dfd52df6087eaaaa0640470e3ccb3e8334971f1fdc7594c9c4ef0a74f6c97"
+      "bytes": 310415,
+      "sha256": "57d68b4615aa5ac93b0d10f81af60d72e3b0db523bf67b61a47e8f9c2cce4664"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -193,8 +193,8 @@
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7454848,
-      "sha256": "f70367ea73fbb0f12eb5ad5cb1613609c6f849f77998be2b3e5291b4e008734c"
+      "bytes": 7454847,
+      "sha256": "97b4fc313f10c7440ef2cc0b787cee7f9c36f70dcde1422ad20ce1c7ec85dfab"
     },
     {
       "key": "assets/covers/aitareya.webp",
@@ -269,22 +269,10 @@
       "sha256": "4cadae6e8cc04a31024128b114c1fd97061ff62fd02b756a259f40879c7bf20d"
     },
     {
-      "key": "assets/covers/chandogya.jpg",
-      "cloudPath": "covers/chandogya.jpg",
-      "bytes": 1137433,
-      "sha256": "6ca21c823c751f0e8b7f518af51f4d2f26d6321bf67dc465527f66e3c52ea15d"
-    },
-    {
       "key": "assets/covers/chandogya.webp",
       "cloudPath": "covers/chandogya.webp",
       "bytes": 109626,
       "sha256": "fc292b44c8a6828cfd5c102f010a094d3136aed67150e88d4146bbe95a768214"
-    },
-    {
-      "key": "assets/covers/cover_default.webp",
-      "cloudPath": "covers/cover_default.webp",
-      "bytes": 126070,
-      "sha256": "2d666a0c00aa17051fd3ee6971a8663556b50b1fc8fae69811f766c4e3f92759"
     },
     {
       "key": "assets/covers/devi_mahatmya.webp",
@@ -337,8 +325,8 @@
     {
       "key": "assets/covers/kena.webp",
       "cloudPath": "covers/kena.webp",
-      "bytes": 156448,
-      "sha256": "24e4af8f4c3891ddc9578c494859b46940789ccacd2dedfd49377275cffd1324"
+      "bytes": 84568,
+      "sha256": "b4bcc764120c7bdef1cf7f666e2f22b8e2ff4b04a849989202c44751eaa226a9"
     },
     {
       "key": "assets/covers/mandukya.webp",
@@ -353,12 +341,6 @@
       "sha256": "7e68510be8624b744a1f8ae97cdddbbc7f353d692901e5e98e8fa52e5d841a91"
     },
     {
-      "key": "assets/covers/nirvana_shatkam.jpg",
-      "cloudPath": "covers/nirvana_shatkam.jpg",
-      "bytes": 923967,
-      "sha256": "2cf530cdcbb11f7727d876364a128af8798deb32156f94eee4bccff3ffe56120"
-    },
-    {
       "key": "assets/covers/nirvana_shatkam.webp",
       "cloudPath": "covers/nirvana_shatkam.webp",
       "bytes": 102518,
@@ -369,12 +351,6 @@
       "cloudPath": "covers/patanjali_yoga_sutras.webp",
       "bytes": 110480,
       "sha256": "6864272cb5a95a7a3dc2bdc073b6fa6213e2f43b4091ebf8722f29f17bb657a3"
-    },
-    {
-      "key": "assets/covers/prashna.jpg",
-      "cloudPath": "covers/prashna.jpg",
-      "bytes": 995550,
-      "sha256": "9d295a636db1aae25ddbf4316a5255057be83b5da2b4c041252bad7ac8b00514"
     },
     {
       "key": "assets/covers/prashna.webp",
