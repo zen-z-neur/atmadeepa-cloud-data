@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-18T16:18:58.192Z",
-  "totalRequiredBytes": 59684438,
-  "totalOnDemandBytes": 272805053,
+  "generatedAt": "2026-12-19T07:14:29.993Z",
+  "totalRequiredBytes": 59649516,
+  "totalOnDemandBytes": 273838573,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 311899,
-      "sha256": "2c628a0cd1360d5308c882f803153e96ece24bb2c0bca96d1273aa0633064e0b"
+      "bytes": 311900,
+      "sha256": "077efc55653e36a78d74251b98562b87dc0193e6f0b2f3eecc74688a3b86c59c"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -97,8 +97,8 @@
     {
       "key": "assets/content/scriptures/gita.json.gz",
       "cloudPath": "content/scriptures/gita.json.gz",
-      "bytes": 1339374,
-      "sha256": "6a603cdbb35ce18c7049c3227e694438058fb63324be7ab6bcf04cc0f95238d4"
+      "bytes": 1321614,
+      "sha256": "f7c1b23ddad1dd254364c74b5b14fbc0047c7650691818f99e897616f9d33cc4"
     },
     {
       "key": "assets/content/scriptures/isha.json.gz",
@@ -187,14 +187,14 @@
     {
       "key": "assets/content/search_index.json.gz",
       "cloudPath": "content/search_index.json.gz",
-      "bytes": 1108381,
-      "sha256": "62bbc7bae617540f3138ced90c7fda8a06ed3815afaf34e537d70f49ea224e72"
+      "bytes": 1108358,
+      "sha256": "3d966193420ed02650cdb1f1188974df4555facb3bd82f74341a2e0ee0843c1d"
     },
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7312487,
-      "sha256": "3034909724125921a5b1dc3f1bc0774e26e8c9d74789fae6f9620956aa289fb7"
+      "bytes": 7295347,
+      "sha256": "ed3d7da560052e4a6446bb5f741028eb37896caeb670ee4d4d2a94b7dda1e57b"
     },
     {
       "key": "assets/covers/aitareya.webp",
@@ -29719,6 +29719,174 @@
       "sha256": "4807c098b4705f66614d2f0dec5c2799a2ca867c6d7096ece51583e541b35ec2"
     },
     {
+      "key": "assets/audio/shloka_vaani/kena/kena_02_001.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_02_001.ogg",
+      "bytes": 35218,
+      "sha256": "41fbfbb7b4737f0b4edb20fe630bd906766fb38836a322cebea64063bee6ef4e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_02_002.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_02_002.ogg",
+      "bytes": 35614,
+      "sha256": "60356442a0f63bc8a026a5c0515196ca381e9fcae46775232d64383cf487ca0d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_02_003.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_02_003.ogg",
+      "bytes": 37894,
+      "sha256": "335e5dc76ecade7be3bafcc52163e1c8a26598d22c468cb0d9977936992c7197"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_02_004.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_02_004.ogg",
+      "bytes": 33215,
+      "sha256": "24ae85b4d8e6283a67927a45eb1e245cf7864ff40c69a835b267b35f0bc0a684"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_02_005.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_02_005.ogg",
+      "bytes": 46036,
+      "sha256": "56caa32f8e6c9a8cd0ca6821e1532eeca6e2619cdb0af6aeb7a648fcfb977426"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_001.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_001.ogg",
+      "bytes": 25940,
+      "sha256": "45c2abc2cd30ee25cbd998043d083bc603e1bb086b3c7d2ceb427414b21df196"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_002.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_002.ogg",
+      "bytes": 47744,
+      "sha256": "512a06777aed41fb3edc45059c8703c041f638f039ea66807824673ab0bac754"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_003.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_003.ogg",
+      "bytes": 24270,
+      "sha256": "e2774ec5b652e6b5abeb2354bdf84c8bc542c3e42ceff74fd18ce1d3d34a2599"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_004.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_004.ogg",
+      "bytes": 37219,
+      "sha256": "32c8761f15cdb02476296da739d4b0a5d2d82de06dc46d3009f36b65bb46d8be"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_005.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_005.ogg",
+      "bytes": 24616,
+      "sha256": "55bb89579fceb2ed4403ae9fea75e5d29df0fda3c936f2a87badba1d69814e5d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_006.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_006.ogg",
+      "bytes": 53058,
+      "sha256": "754fec627ef82df36577086c40a5768b4ee07cfd5d58339066bbffc1c90800e2"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_007.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_007.ogg",
+      "bytes": 25575,
+      "sha256": "941cd1dad6b959ed6f561df22abb0371e6d60145a058da9b90219f31c1d298b9"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_008.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_008.ogg",
+      "bytes": 35037,
+      "sha256": "3fb286f3dc28f2c2e49c859c41988a39afc2426c759e843889b787f8a31aa15a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_009.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_009.ogg",
+      "bytes": 25161,
+      "sha256": "dee4c7d4ad7e033ea1e2a7c94ef0b7d33de022f8a6edf0662651e6dd0982f068"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_010.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_010.ogg",
+      "bytes": 54696,
+      "sha256": "9d73b5af739b1cb41ed461b4056a08564c76bf1969217cb890f90703b762a17a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_011.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_011.ogg",
+      "bytes": 37140,
+      "sha256": "8789c10f9599dcdbc8a05c8f6037bef336d34236670735f18f1a07bfbb943705"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_03_012.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_03_012.ogg",
+      "bytes": 36065,
+      "sha256": "b9a6c52d2f5560978f0a69f0d1f00cb319b104805e5c3bfa47715c424ab25f81"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_001.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_001.ogg",
+      "bytes": 34966,
+      "sha256": "901ad5d97bdd8689ccd2a21784f5ef46028749bed16968f76ecf02ce2cb5bb95"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_002.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_002.ogg",
+      "bytes": 46420,
+      "sha256": "c3a08b763ad7f393d855e78edabda8d453ffe22991f29591d86ab1af337cf5c1"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_003.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_003.ogg",
+      "bytes": 38200,
+      "sha256": "1f9cb7ab855afc144dc0deccdf6e54be701c4ed1bda65a0a79b12bf6bee0d206"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_004.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_004.ogg",
+      "bytes": 29115,
+      "sha256": "bca32584aef7a11a855dd87a1646e9ce7bbf156d0cb7d4711e8c31cf210385e8"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_005.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_005.ogg",
+      "bytes": 30470,
+      "sha256": "44f7e8e7a6700e85f3cd405fd42f482cf19340010c86be8aaebafdac1c3c4d56"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_006.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_006.ogg",
+      "bytes": 39442,
+      "sha256": "dc1657e6acb00e411e82880051d6dbe93f482b1f3a8823c86e098677bff2eb21"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_007.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_007.ogg",
+      "bytes": 29642,
+      "sha256": "e2b489217164b54479f4dffc1bfdbb334099ffae458bd4a470dacf5314f34d15"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_008.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_008.ogg",
+      "bytes": 25374,
+      "sha256": "4d66e45ec7deed9bb1a3fdf12f7231a8dfe705ea9af03720cc2f61aa4e079433"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_04_009.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_04_009.ogg",
+      "bytes": 35115,
+      "sha256": "d94cbd67914649ac1ded2763b708d49603af9cd87d78b7d76ec4114c735a8d64"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_1001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_1001_001.ogg",
+      "bytes": 90347,
+      "sha256": "83f2c367586f0daa70ea028dea8815f1b712995f170f34d97e48b86c82f70759"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kena/kena_3001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/kena/kena_3001_001.ogg",
+      "bytes": 17991,
+      "sha256": "226e4b7b060902bd14c5a743b28c2d93d4e2082fa82b760f779fbc88a744208e"
+    },
+    {
       "key": "assets/audio/shloka_vaani/mandukya/mandukya_01_001.ogg",
       "cloudPath": "audio/shloka_vaani/mandukya/mandukya_01_001.ogg",
       "bytes": 50474,
@@ -29793,8 +29961,8 @@
     {
       "key": "assets/audio/shloka_vaani/manifest.json",
       "cloudPath": "audio/shloka_vaani/manifest.json",
-      "bytes": 538708,
-      "sha256": "5bd0a4b0a66576486ee48a31d9bee9079f7b408feb5ec989fe1ce85d27ba0eb0"
+      "bytes": 540648,
+      "sha256": "492f6c738ba863628ab46c6347eea3e5c68be072e8ff3b1f25d7249b7616c3a9"
     },
     {
       "key": "assets/audio/shloka_vaani/nirvana_shatkam/nirvana_shatkam_01_001.ogg",
