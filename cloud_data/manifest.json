@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-19T07:14:29.993Z",
-  "totalRequiredBytes": 59649516,
-  "totalOnDemandBytes": 273838573,
+  "generatedAt": "2026-12-19T18:39:12.658Z",
+  "totalRequiredBytes": 59515607,
+  "totalOnDemandBytes": 275628822,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 311900,
-      "sha256": "077efc55653e36a78d74251b98562b87dc0193e6f0b2f3eecc74688a3b86c59c"
+      "bytes": 311899,
+      "sha256": "a9a3cbb463f2a204f306fd4d51c66f167bdaa4c7051e31fb1e072b4f711699b9"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -97,8 +97,8 @@
     {
       "key": "assets/content/scriptures/gita.json.gz",
       "cloudPath": "content/scriptures/gita.json.gz",
-      "bytes": 1321614,
-      "sha256": "f7c1b23ddad1dd254364c74b5b14fbc0047c7650691818f99e897616f9d33cc4"
+      "bytes": 1254596,
+      "sha256": "d139fceefe739c652cf6bf4f1b7f1eb020b9192a3e617df6d372087ee196d1df"
     },
     {
       "key": "assets/content/scriptures/isha.json.gz",
@@ -193,8 +193,8 @@
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7295347,
-      "sha256": "ed3d7da560052e4a6446bb5f741028eb37896caeb670ee4d4d2a94b7dda1e57b"
+      "bytes": 7228457,
+      "sha256": "19776c5b1488e8dda146b7a32fcb10608a6a207c52d04cb8d509cdb150696d20"
     },
     {
       "key": "assets/covers/aitareya.webp",
@@ -29961,8 +29961,8 @@
     {
       "key": "assets/audio/shloka_vaani/manifest.json",
       "cloudPath": "audio/shloka_vaani/manifest.json",
-      "bytes": 540648,
-      "sha256": "492f6c738ba863628ab46c6347eea3e5c68be072e8ff3b1f25d7249b7616c3a9"
+      "bytes": 543078,
+      "sha256": "156588fe880135faec7e49030e463707549f74bb79f87db102224cce92c6eeaf"
     },
     {
       "key": "assets/audio/shloka_vaani/nirvana_shatkam/nirvana_shatkam_01_001.ogg",
@@ -31649,6 +31649,168 @@
       "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_01_007.ogg",
       "bytes": 44876,
       "sha256": "4f3eb6599798e0f0c3fbf6c211024e8f97b3f048749fe7f449f8d922ed076aa6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_02_001.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_02_001.ogg",
+      "bytes": 79430,
+      "sha256": "6fa5f6a97ea34f20a10c1b7534e53e765d977d61a30ebc68543e0b2161272e0e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_02_002.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_02_002.ogg",
+      "bytes": 81097,
+      "sha256": "37234877b3e60578553e735f43b8cb5a3cfc6d47cebcd13e6c6938bf6ec680a2"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_02_003.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_02_003.ogg",
+      "bytes": 89202,
+      "sha256": "ce66842c55f92ecd1ed562e08962e66be9681da2169d3f25d94dc12ee222f810"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_02_004.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_02_004.ogg",
+      "bytes": 54572,
+      "sha256": "e806f24b536553aebb523d4e110aed95ddb3c01ea4bd90891fdbe20e875a9762"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_02_006.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_02_006.ogg",
+      "bytes": 134183,
+      "sha256": "a319b84a662449c7dd9b6d09662ae35fb4c8eefc408ec641aedb2023f46e6e19"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_02_007.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_02_007.ogg",
+      "bytes": 22394,
+      "sha256": "55882143dcfeda721a09a37f6eb1f876b8e5a72f82a7b6bb98c48fe8b5d43b7a"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_03_001.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_03_001.ogg",
+      "bytes": 50236,
+      "sha256": "ba36339fd5d3b4801ee746d5363f7fa8534511607627c72f2490d2d9df3b9735"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_03_002.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_03_002.ogg",
+      "bytes": 65517,
+      "sha256": "da58d784173fcc9983665c35529599a177b86c8f33cce8f95d992197faad730e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_03_003.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_03_003.ogg",
+      "bytes": 52862,
+      "sha256": "c9f37d95aeb2bd8ae142874e2d537ec56f3ded2058b7cb014c81e14fcd03c39d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_03_004.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_03_004.ogg",
+      "bytes": 32688,
+      "sha256": "89d4731eec28bd40483955bdedcd1cf0d436b9e27842a1b5ed37119f2e7d91e5"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_04_001.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_04_001.ogg",
+      "bytes": 71689,
+      "sha256": "1b3f5a7e179d9515d86ddb0b2b79de53857879a6d098564c26d33922bb0695ed"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_04_002.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_04_002.ogg",
+      "bytes": 93440,
+      "sha256": "5fc045b1cdaae2681fbb555cde584d9133054dcd04a62e943000c2471ea4aba5"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_04_003.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_04_003.ogg",
+      "bytes": 115984,
+      "sha256": "4c3e0e9f35a350d4bae14bad99df48a588fafb4acdf11b8646e73d4f25d3052c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_04_004.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_04_004.ogg",
+      "bytes": 109071,
+      "sha256": "32559f42bb7f4feb12f23e504e5d42b70b2283b8cfe325a014a98d62e88f96c7"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_04_005.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_04_005.ogg",
+      "bytes": 131217,
+      "sha256": "e57a0647060d6e0445bf375d4f5933c1eb163eade9e6095161a40b2c746a59be"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_04_006.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_04_006.ogg",
+      "bytes": 38240,
+      "sha256": "44ebb1bcb970130dc04329fcb6425302f3e72051b3c8efa6f2e794613afb5b1d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_05_001.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_05_001.ogg",
+      "bytes": 53263,
+      "sha256": "97ff8ea21a0f293d6284ca4300bd0061c6166ec9846f712784008243fd96008b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_05_002.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_05_002.ogg",
+      "bytes": 14286,
+      "sha256": "70dcefb437d45fada9ce31b7406df4c36dc2f37a0c835b2e667da4a87f67f740"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_05_003.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_05_003.ogg",
+      "bytes": 58974,
+      "sha256": "890ec7f1150d99367df83a10988b846d0c1ee7d162bc1d9b9b87e17fff29684f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_05_004.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_05_004.ogg",
+      "bytes": 18150,
+      "sha256": "95d6ffef4ee323619d27f19b56c6b07389519b0b0c848c6087a589603b116c16"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_05_005.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_05_005.ogg",
+      "bytes": 68231,
+      "sha256": "70548265c8e65c2b62a1d92518dbdf170a0e08b9c05cb76adcce557cedb51e26"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_05_006.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_05_006.ogg",
+      "bytes": 46809,
+      "sha256": "bb269ffa2d42cb76dfe2a6836082a223c8a2afd349a6ce73da1364364836c663"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_05_007.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_05_007.ogg",
+      "bytes": 62776,
+      "sha256": "840afbf4ed075012afcdba4446cb96db76863b22de055100d6b5f73077ac28c1"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_06_001.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_06_001.ogg",
+      "bytes": 46232,
+      "sha256": "29ddd250c93b680cf40b606ea38b59d71e3df8741bb71ea8cd925ed17be4abfb"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_06_002.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_06_002.ogg",
+      "bytes": 102547,
+      "sha256": "0733e3ac1b29b5f4128172ded5c4d055994ab6c0d011b2c655eb52a6e3248011"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_06_003.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_06_003.ogg",
+      "bytes": 25143,
+      "sha256": "6825485927bf467ce24fa738709eb35dea0178c3ee3620fb9f647cecf7357057"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/tattvabodha/tattvabodha_06_004.ogg",
+      "cloudPath": "audio/shloka_vaani/tattvabodha/tattvabodha_06_004.ogg",
+      "bytes": 69586,
+      "sha256": "512c1f3dcdae055326a72b2e89ebafb5b0169aaab3d477e6e6291594ab240cb4"
     }
   ]
 }
