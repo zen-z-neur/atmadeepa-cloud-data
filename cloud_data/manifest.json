@@ -1,8 +1,8 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-21T17:23:39.425Z",
+  "generatedAt": "2026-12-21T19:09:26.816Z",
   "totalRequiredBytes": 59681690,
-  "totalOnDemandBytes": 275628822,
+  "totalOnDemandBytes": 276966731,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
@@ -29665,6 +29665,180 @@
       "sha256": "0ec153b07780934f97ce4ef48b5fbddf4eb12ab1e120557550326718a9e5f050"
     },
     {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_001.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_001.ogg",
+      "bytes": 69303,
+      "sha256": "4761c644af6700796d1e052bcb324a4790f1a45124f833c09455f1ddb0d7f6e6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_002.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_002.ogg",
+      "bytes": 35348,
+      "sha256": "c97ae14840644cfd2e0975c251f34b8ffb0c3c738af0596c7fe06beffc10ec8e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_003.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_003.ogg",
+      "bytes": 46966,
+      "sha256": "85670e53ff3501aac83e37aa3a3bafec79775e05b9373c7bdc65fe1bdc92bd1e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_004.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_004.ogg",
+      "bytes": 48823,
+      "sha256": "6ebd3ec4b4cfb325e5733f0d47ac8911ebfef3da264a632ecde69c6ea75f43e5"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_005.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_005.ogg",
+      "bytes": 32624,
+      "sha256": "b071611e13dd9b6b3a88b478c455e21574e6479e03465f777ff2a76cded7179e"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_006.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_006.ogg",
+      "bytes": 46260,
+      "sha256": "4b603ff79776e14b99776a00ddcebc6b61e0842b631f48623c03dfa5ae5aee0b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_007.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_007.ogg",
+      "bytes": 47130,
+      "sha256": "c8aad071f9f8cfc8ad504a67cfe2455f2c01f124d2c1043d8d60cc6bfb94f4bc"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_008.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_008.ogg",
+      "bytes": 45674,
+      "sha256": "32a51678ad75f61c4591caab3e81c2d363f3c4ae1482643492c95426e713b87c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_009.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_009.ogg",
+      "bytes": 40566,
+      "sha256": "4308284002364bd42b17e58309291ee783cb49d13b2df4f811b73f7fbe22aaf8"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_010.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_010.ogg",
+      "bytes": 38084,
+      "sha256": "859749d8dfb2f2192bf5c127694dd120cd84d4c697daa8942638189c26844955"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_011.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_011.ogg",
+      "bytes": 47174,
+      "sha256": "f0bca44667462628a519fa75ee75169c4ca024d6c0be9f80609449fe217c69e3"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_012.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_012.ogg",
+      "bytes": 45897,
+      "sha256": "0031d0691c78a8c0354236c2567bb4e31f718376473a497060014ca34b9d02a3"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_013.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_013.ogg",
+      "bytes": 44269,
+      "sha256": "f588ab34b8f08c105d682ef9c527708db908ce93015ca9e7899504a4e7f0b5f0"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_014.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_014.ogg",
+      "bytes": 48445,
+      "sha256": "a97f39f82088ebf1dfebcef9e77c1a3ab60742b8677a1f144debe2975d040bf9"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_015.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_015.ogg",
+      "bytes": 44051,
+      "sha256": "a45f2b5726e2872bd26cf0ebac761c128029592650f529d6fc120f7bc619d517"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_016.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_016.ogg",
+      "bytes": 46218,
+      "sha256": "d4cf5c127ddc2c32ca0731b1395b682f6e6b1ab0f5d4c7f709a85a77494ffd84"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_017.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_017.ogg",
+      "bytes": 40829,
+      "sha256": "9679fe1d4b5281d577c36b560084c4737c65d08a7cfed4eac6212fce6a0c3a68"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_018.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_018.ogg",
+      "bytes": 32392,
+      "sha256": "c732d26ed9a10cde842481954a79299e8db800351d34a73f8b608618762b4658"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_019.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_019.ogg",
+      "bytes": 45851,
+      "sha256": "cb94d7fb29b767962481ed3443f618f3f6c14dda65825aafd06a1d580b56324d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_020.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_020.ogg",
+      "bytes": 44649,
+      "sha256": "d6d547a6ee65fb976904ebb4676d846d39cd8b06805876134f3f951ee13c224b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_021.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_021.ogg",
+      "bytes": 39085,
+      "sha256": "d662955a285c565438db726627b880f7f99d57c2ff06749a5e56fcfdb5499bb4"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_022.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_022.ogg",
+      "bytes": 31592,
+      "sha256": "37084985e1b354bee08e0b9b56eec24f3580887fdcbc484e84b2c32eed23cb1f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_023.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_023.ogg",
+      "bytes": 33263,
+      "sha256": "ccfc4ba3555598e1376718142eba6c2414be73a5d31ad22611ad53ed52425d6c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_024.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_024.ogg",
+      "bytes": 38262,
+      "sha256": "888c36a8c7fa17dbf48c623910b4044055b9418e1172ecd3c859ee6c598d9e9c"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_01_025.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_01_025.ogg",
+      "bytes": 94530,
+      "sha256": "c051e836a7c8c35e7fc7c399799b9884e203141179bf8de81d257fb6f887043b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_1001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_1001_001.ogg",
+      "bytes": 42280,
+      "sha256": "18d196c290982485bb4980a47b09b407dbf387e4e980e23db4780b0746330bb6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_3001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_3001_001.ogg",
+      "bytes": 83770,
+      "sha256": "af21d29e7600fe83a705527f4acca13ec023a676dc4a5ac56baefd17695f4091"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_3001_002.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_3001_002.ogg",
+      "bytes": 34640,
+      "sha256": "47a4c93c48f2c05a4c22752f3c53c179094471055ef1e9d0a2d554ff00bea989"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/kaivalya/kaivalya_3001_003.ogg",
+      "cloudPath": "audio/shloka_vaani/kaivalya/kaivalya_3001_003.ogg",
+      "bytes": 47549,
+      "sha256": "f6bac4120449b0233401fedb806e66070a664fa98101f582261c9dd7a43fd87f"
+    },
+    {
       "key": "assets/audio/shloka_vaani/kena/kena_01_001.ogg",
       "cloudPath": "audio/shloka_vaani/kena/kena_01_001.ogg",
       "bytes": 49708,
@@ -29961,8 +30135,8 @@
     {
       "key": "assets/audio/shloka_vaani/manifest.json",
       "cloudPath": "audio/shloka_vaani/manifest.json",
-      "bytes": 543078,
-      "sha256": "156588fe880135faec7e49030e463707549f74bb79f87db102224cce92c6eeaf"
+      "bytes": 545463,
+      "sha256": "6af9f5d4b082312cc7d5e9ede3d23b77ada8230098ce5ed291f8a9073a9c67dd"
     },
     {
       "key": "assets/audio/shloka_vaani/nirvana_shatkam/nirvana_shatkam_01_001.ogg",
