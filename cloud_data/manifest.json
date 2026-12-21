@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-19T18:39:12.658Z",
-  "totalRequiredBytes": 59515607,
+  "generatedAt": "2026-12-21T17:23:39.425Z",
+  "totalRequiredBytes": 59681690,
   "totalOnDemandBytes": 275628822,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 311899,
-      "sha256": "a9a3cbb463f2a204f306fd4d51c66f167bdaa4c7051e31fb1e072b4f711699b9"
+      "bytes": 312185,
+      "sha256": "0a4b76ba0e4411a8b5246e314940f5dc15ffb6a178c2eeae309088a94a04bdef"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -19,8 +19,8 @@
     {
       "key": "assets/content/scriptures/aitareya.json.gz",
       "cloudPath": "content/scriptures/aitareya.json.gz",
-      "bytes": 46773,
-      "sha256": "a2b2a1a2ef52984173faa24ec48284be606f19b937983e448d58a05620902245"
+      "bytes": 66512,
+      "sha256": "13932c13db2a5e85f7ec2c010ca01309f74a596e99bf2f78ff0ff1eb0a6c04fc"
     },
     {
       "key": "assets/content/scriptures/aparokshanubhuti.json.gz",
@@ -109,8 +109,8 @@
     {
       "key": "assets/content/scriptures/kaivalya.json.gz",
       "cloudPath": "content/scriptures/kaivalya.json.gz",
-      "bytes": 3939,
-      "sha256": "285812fa885882b95ef028def2643a442fb4078da402d39d214dacc77547f60c"
+      "bytes": 64344,
+      "sha256": "e7fca7a8a85b5840553babad7d2bbb0bbd7b6fb3cc2dc6e9b8aad799ed5cd33a"
     },
     {
       "key": "assets/content/scriptures/katha.json.gz",
@@ -187,14 +187,14 @@
     {
       "key": "assets/content/search_index.json.gz",
       "cloudPath": "content/search_index.json.gz",
-      "bytes": 1108358,
-      "sha256": "3d966193420ed02650cdb1f1188974df4555facb3bd82f74341a2e0ee0843c1d"
+      "bytes": 1114026,
+      "sha256": "5e566d75d1aa3aae646f7b3d968307dea641a31eb2783d004738458653fbdfa7"
     },
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7228457,
-      "sha256": "19776c5b1488e8dda146b7a32fcb10608a6a207c52d04cb8d509cdb150696d20"
+      "bytes": 7308442,
+      "sha256": "86cd075ce780ea94be15b20db126863f9998b5357a1cae650b65ded400f43761"
     },
     {
       "key": "assets/covers/aitareya.webp",
