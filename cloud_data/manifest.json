@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generatedAt": "2026-12-22T04:19:21.444Z",
-  "totalRequiredBytes": 59750134,
-  "totalOnDemandBytes": 279379373,
+  "generatedAt": "2026-12-22T04:31:41.305Z",
+  "totalRequiredBytes": 59750136,
+  "totalOnDemandBytes": 280399771,
   "requiredAssets": [
     {
       "key": "assets/content/catalog_index.json.gz",
       "cloudPath": "content/catalog_index.json.gz",
-      "bytes": 312187,
-      "sha256": "1c99331f0656fb1959f8f979c5175dc4cec83202f5723cc2a3ea7aa2cddc0350"
+      "bytes": 312188,
+      "sha256": "fd0217410f43963d4016d9f6e7bfb8af815d51181e08e05d365066547e05d9c3"
     },
     {
       "key": "assets/content/quiz_references.json.gz",
@@ -193,8 +193,8 @@
     {
       "key": "assets/content/ui_fixture.json.gz",
       "cloudPath": "content/ui_fixture.json.gz",
-      "bytes": 7343046,
-      "sha256": "f285e32a7a425464167be12a02ff8514b6369b1e3ceef7f10d55a375a967876b"
+      "bytes": 7343047,
+      "sha256": "bb85364006bdda2a26504d6fb6f78f9119564d38ac524aef3835f1baf226c9d7"
     },
     {
       "key": "assets/covers/aitareya.webp",
@@ -13813,10 +13813,112 @@
       "sha256": "cc64c032a35c9e97475c45a160638106f25d5662999a161404967fbe6695dc43"
     },
     {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_1001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_1001_001.ogg",
+      "bytes": 54295,
+      "sha256": "6bba378db62e2b3b6adbf49856374d238ec62403e495661efbe62693d92a2a1b"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_1001_002.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_1001_002.ogg",
+      "bytes": 20388,
+      "sha256": "43b51ea134c7bc1a83ef351ffd0da82f795815776231722d47182d409e992282"
+    },
+    {
       "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_10_001.ogg",
       "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_10_001.ogg",
       "bytes": 71516,
       "sha256": "08be7800837fe3cfdf2d6516cbe63f42537b60cc45523554ce2fa90cbfdcb7e6"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_10_002.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_10_002.ogg",
+      "bytes": 48828,
+      "sha256": "ff0dde3020ec7256bf39d1ebaad4bd639ae843325823531cf5319accbbf9b18f"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_10_003.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_10_003.ogg",
+      "bytes": 34093,
+      "sha256": "e24e124e71e62513534b6c5144bc84923651e76dc81fc5dde7c672532b8af236"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_10_004.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_10_004.ogg",
+      "bytes": 38111,
+      "sha256": "4ad28dbf6500fa5c71d0375e3f91ef157572d7efbeb4dda960d5370e8a5d689d"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_11_001.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_11_001.ogg",
+      "bytes": 126155,
+      "sha256": "a7f3028ccd5c8de42702e7db60d3a79ae7ed84c77c8560fc7bd60969ad2d25d0"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_11_002.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_11_002.ogg",
+      "bytes": 43507,
+      "sha256": "184b02064d14f237a71541f6200ba39ead25d344c63af76a3cef903456c89aa8"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_12_001.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_12_001.ogg",
+      "bytes": 48316,
+      "sha256": "217b1ad6e06a7a6fe02c9b75792421190e0d18004b8b55c3e4c8f2ded59eb6da"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_12_002.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_12_002.ogg",
+      "bytes": 72137,
+      "sha256": "9840fcca49d870e5dd32ee14aa6cb2cf8926468e4d4aa591d2bcf671df04a2ac"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_12_003.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_12_003.ogg",
+      "bytes": 67933,
+      "sha256": "6c4ae0c8ef34f53c2b0b0e92470c6b872963eb2f74655cf046ad078a7dafba18"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_13_001.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_13_001.ogg",
+      "bytes": 74805,
+      "sha256": "d78f82e2151698f1f20dcc7fe7a5759f7c57999fbfc274de428d51ddd5bbd371"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_13_002.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_13_002.ogg",
+      "bytes": 66574,
+      "sha256": "da04a684f3fd44608c8f7bfe60f28ad8d51709a813c5d8721b743d00dd0a1935"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_13_003.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_13_003.ogg",
+      "bytes": 38805,
+      "sha256": "0ad7314f66e688f84d21e3ed54f23839dc6d535ab5930840ef560c2b2138b0f0"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_13_004.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_13_004.ogg",
+      "bytes": 75510,
+      "sha256": "2b9889a4bd2a73ff960076a12899c35699d96f15a94ed38e03edd7437e52bd35"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_3001_001.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_3001_001.ogg",
+      "bytes": 64691,
+      "sha256": "f4a03af66ee029ef16d0326f7d3bfb6376918dbb50b8ff7e952e5978e5e1ff80"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_3001_002.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_3001_002.ogg",
+      "bytes": 101385,
+      "sha256": "9452978120ce63d4fcbb21faecbfd1c407070fc2c04d699f90c2c7212282b9ab"
+    },
+    {
+      "key": "assets/audio/shloka_vaani/devi_mahatmya/devi_mahatmya_3001_003.ogg",
+      "cloudPath": "audio/shloka_vaani/devi_mahatmya/devi_mahatmya_3001_003.ogg",
+      "bytes": 43213,
+      "sha256": "0fdda70765ffdd80247250032d1229d84314e3af148636028c8b94c6ad5013de"
     },
     {
       "key": "assets/audio/shloka_vaani/drik_drishya_viveka/drik_drishya_viveka_01_001.ogg",
@@ -30285,8 +30387,8 @@
     {
       "key": "assets/audio/shloka_vaani/manifest.json",
       "cloudPath": "audio/shloka_vaani/manifest.json",
-      "bytes": 550866,
-      "sha256": "db9e3214a26ffe8e6afbbb972ddd27c14105cd8ff6dff22dae0c7d9eedd93c28"
+      "bytes": 552518,
+      "sha256": "3010486349214b5f402b3d9e79af6c313fcccf005c4cac580cd652253a6baa27"
     },
     {
       "key": "assets/audio/shloka_vaani/nirvana_shatkam/nirvana_shatkam_01_001.ogg",
